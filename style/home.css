@@ -220,7 +220,7 @@ h3 {
 }
 
 .subhead {
-  color: #d9ff66;
+  color: #c3eb4c;
 }
 
 .btn{
@@ -265,11 +265,11 @@ h3 {
   content: "";
   position: absolute;
 
-  inset: -5px;
+  inset: -15px;
 
   background: radial-gradient(
     circle,
-    #D9FF66,
+    #aedc25,
     transparent 87%
   );
 
@@ -299,11 +299,21 @@ h3 {
   border-left: 4px solid #c6ff00  ;
 }
 
+.home-image:hover .top-left{
+  top: -25px;
+  left: -25px;
+}
+
 .top-right{
   top: -15px;
   right: -15px;
   border-top: 4px solid #c6ff00;
   border-right: 4px solid #c6ff00  ;
+}
+
+.home-image:hover .top-right{
+  top: -25px;
+  right: -25px;
 }
 
 .bottom-left{
@@ -313,6 +323,11 @@ h3 {
   border-left: 4px solid #c6ff00  ;
 }
 
+.home-image:hover .bottom-left{
+  bottom: -25px;
+  left: -25px;
+}
+
 .bottom-right{
   bottom: -15px;
   right: -15px;
@@ -320,3 +335,7 @@ h3 {
   border-right: 4px solid #c6ff00  ;
 }
 
+.home-image:hover .bottom-right{
+  bottom: -25px;
+  right: -25px;
+}
