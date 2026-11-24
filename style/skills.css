@@ -52,17 +52,18 @@
   position: absolute;
   content: "";
   inset: -15px;
-  background: radial-gradient(circle, #d9ff66, transparent 87%);
+  background: radial-gradient(circle, #9bb159, transparent 50%);
   filter: blur(150px);
   z-index: 0;
 }
 
 .card {
   padding: 1rem;
-  background-color: #151913;
+  background-color: #0e0e0e !important;
   width: 80%;
   height: 62%;
   border-radius: 10px;
+  z-index: 100;
 }
 
 .card-1 {

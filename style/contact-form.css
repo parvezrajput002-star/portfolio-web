@@ -27,7 +27,7 @@
   flex-direction: column;
   gap: 1.4rem;
   padding: 0.9rem 1.2rem;
-  background-color: #13140f;
+  background-color: #0e0e0e !important;
   width: 93%;
   height: 85%;
   z-index: 2;
@@ -36,7 +36,7 @@
 .contact-container::before {
   content: "";
   position: absolute;
-  background: radial-gradient(circle, #c6ff00, transparent 100%);
+  background: radial-gradient(circle, #9bb159, transparent 70%);
   inset: 1px;
   z-index: 0;
   filter: blur(150px);
