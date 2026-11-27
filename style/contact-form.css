@@ -4,9 +4,9 @@
   justify-content: center;
   flex-direction: column;
   max-width: 1200px;
-  height: 90vh;
   margin: auto;
-  margin-top: 3rem;
+  margin-top: 8rem;
+  height: auto;
 }
 
 .contact-container {
@@ -148,4 +148,32 @@ label {
 
 .no-cursor::placeholder {
   user-select: none;
+}
+
+@media screen and (max-width: 768px) {
+  #form {
+    padding: 0.8rem;
+    margin-top: 3rem;
+  }
+
+  .contact-head {
+    font-size: 2.5rem;
+  }
+
+  #head::before {
+    content: none;
+  }
+
+  .contact-container {
+    height: auto;
+    width: 100%;
+  }
+
+  .contact-form {
+    height: auto;
+  }
+
+  .submit-btn:hover {
+    transform: translateY(0);
+  }
 }

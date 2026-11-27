@@ -22,7 +22,6 @@
     <title>Portfolio</title>
   </head>
   <body>
-    <!-- From Uiverse.io by amir_6539 -->
     <div class="container">
       <div id="stars"></div>
       <div id="stars2"></div>
@@ -40,7 +39,27 @@
         </div>
 
         <div class="links">
-          <ul>
+          <div class="toggle-box">
+            <span class="material-symbols-outlined" id="Toggle"> menu </span>
+            <ul class="toggle-list">
+              <li><a class="fir-link" id="nav-link" href="#home">Home</a></li>
+              <li>
+                <a class="sec-link" id="nav-link" href="#about-section"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a class="thi-link" id="nav-link" href="#my-skills"
+                  >My Skills</a
+                >
+              </li>
+              <li>
+                <a class="for-link" id="nav-link" href="#form">Contact</a>
+              </li>
+            </ul>
+          </div>
+
+          <ul class="ul-1">
             <li><a class="fir-link" id="nav-link" href="#home">Home</a></li>
             <li>
               <a class="sec-link" id="nav-link" href="#about-section">About</a>
@@ -63,12 +82,14 @@
               Hi,<br />
               I’m Parvez Rajput from PR.WebServices_
             </h3>
-            <p class="main-para">
-              With a strong foundation in HTML5, CSS3, and JavaScript, I build
-              clean, responsive, and fast-loading websites. Currently, I am
-              expanding my skills into React to create dynamic, modern web
-              applications.
-            </p>
+            <i>
+              <p class="main-para">
+                With a strong foundation in HTML5, CSS3, and JavaScript, I build
+                clean, responsive, and fast-loading websites. Currently, I am
+                expanding my skills into React to create dynamic, modern web
+                applications.
+              </p>
+            </i>
             <div class="btn">
               <a class="btn-link" href="#my-skills">
                 My Skills<span class="material-symbols-outlined">
@@ -83,9 +104,11 @@
             <div class="corner bottom-right"></div>
             <div class="corner bottom-left"></div>
             <img
+            class="main-image"
               src="/assets/pexels-emre-akyol-320381804-18096282_optimized_50.webp"
               alt="home Image" />
           </div>
+          <i class="italic"><p class="disc" style="font-size: 1.1rem; margin-top: 1.2rem; color: #b6bfaf;">Turning ideas into clean, responsive code.</p></i>
         </main>
       </section>
 
@@ -104,38 +127,46 @@
               <h2 class="my-name">
                 Hi , I'm <span class="name"> Parvez Rajput</span>
               </h2>
-              <p class="about-para-1">
-                I am a dedicated Web Developer and Digital Services Provider
-                with a strong focus on building high-performing, responsive, and
-                SEO-friendly websites. I specialize in turning business ideas
-                into modern digital experiences using clean code and
-                user-centric design. Let’s collaborate to build a strong digital
-                presence that delivers measurable results.
-              </p>
+              <i
+                ><p class="about-para-1">
+                  I am a dedicated Web Developer and Digital Services Provider
+                  with a strong focus on building high-performing, responsive,
+                  and SEO-friendly websites. I specialize in turning business
+                  ideas into modern digital experiences using clean code and
+                  user-centric design. Let’s collaborate to build a strong
+                  digital presence that delivers measurable results.
+                </p></i
+              >
               <h2 style="color: #c6ff00">What I Do & How I Help:</h2>
               <li style="word-spacing: 1px; color: #b6bfaf">
                 <span style="color: #d7f07d; font-size: 1.2rem"
                   >Custom Web Development:</span
                 >
-                Building fast-loading, mobile-responsive websites tailored to
-                your brand using modern web technologies (HTML5, CSS3,
-                JavaScript).
+                <i>
+                  Building fast-loading, mobile-responsive websites tailored to
+                  your brand using modern web technologies (HTML5, CSS3,
+                  JavaScript).
+                </i>
               </li>
               <li style="color: #b6bfaf">
                 <span style="color: #d7f07d; font-size: 1.2rem"
                   >UI/UX & Web Design:</span
                 >
-                Creating clean, engaging interfaces that improve user experience
-                and keep visitors on your site longer.
+                <i>
+                  Creating clean, engaging interfaces that improve user
+                  experience and keep visitors on your site longer.
+                </i>
               </li>
               <li style="color: #b6bfaf">
                 <span style="color: #d7f07d; font-size: 1.2rem"
                   >Digital & SEO Services:</span
                 >
-                Optimizing websites for search engines to improve online
-                visibility, organic traffic, and business growth. My mission is
-                to provide reliable, scalable, and result-driven web solutions
-                for startups, small businesses, and personal brands.
+                <i>
+                  Optimizing websites for search engines to improve online
+                  visibility, organic traffic, and business growth. My mission
+                  is to provide reliable, scalable, and result-driven web
+                  solutions for startups, small businesses, and personal brands.
+                </i>
               </li>
             </div>
           </div>
@@ -147,19 +178,24 @@
           <h1 class="skills-head">
             My <span class="skill-title">Skills_</span>
           </h1>
-          <p class="skills-para">
-            Technology I use to build clean and fast websites.
-          </p>
+          <i>
+            <p class="skills-para">
+              Technology I use to build clean and fast websites.
+            </p>
+          </i>
           <div class="cards-container">
             <div class="card card-1">
               <div class="skill-title">
                 <h1 id="skill-name">HTML5</h1>
                 <h1 class="number">95%</h1>
               </div>
-              <p class="para">
-                With a strong foundation in HTML5, I structure clean, semantic,
-                SEO-friendly web pages, responsive, and loading websites.
-              </p>
+              <i>
+                <p class="para">
+                  With a strong foundation in HTML5, I structure clean,
+                  semantic, SEO-friendly web pages, responsive, and loading
+                  websites.
+                </p>
+              </i>
               <div class="line"></div>
               <div class="A left-top"></div>
               <div class="A right-bottom"></div>
@@ -169,10 +205,12 @@
                 <h1 id="skill-name">CSS3 & Animations</h1>
                 <h1 class="number">75%</h1>
               </div>
-              <p class="para">
-                Using modern CSS3 and smooth animations, I design visually
-                appealing and fully responsive layouts.
-              </p>
+              <i>
+                <p class="para">
+                  Using modern CSS3 and smooth animations, I design visually
+                  appealing and fully responsive layouts.
+                </p>
+              </i>
               <div class="line-2"></div>
               <div class="b left-top"></div>
               <div class="b right-bottom"></div>
@@ -182,10 +220,12 @@
                 <h1 id="skill-name">JavaScript (ES6+)</h1>
                 <h1 class="number">97%</h1>
               </div>
-              <p class="para">
-                With solid knowledge of JavaScript (ES6+), I build interactive,
-                dynamic, and fast-loading web applications.
-              </p>
+              <i>
+                <p class="para">
+                  With solid knowledge of JavaScript (ES6+), I build
+                  interactive, dynamic, and fast-loading web applications.
+                </p>
+              </i>
               <div class="line-3" style="--level: 95%"></div>
               <div class="c left-top"></div>
               <div class="c right-bottom"></div>
@@ -195,10 +235,13 @@
                 <h1 id="skill-name">React.js</h1>
                 <h1 class="number">(Expanding)</h1>
               </div>
-              <p class="para">
-                Building upon a strong foundation in HTML, CSS, and JavaScript,
-                I create modern and scalable user interfaces with React.js.
-              </p>
+              <i>
+                <p class="para">
+                  Building upon a strong foundation in HTML, CSS, and
+                  JavaScript, I create modern and scalable user interfaces with
+                  React.js.
+                </p>
+              </i>
               <div class="line-4"></div>
               <div class="d left-top"></div>
               <div class="d right-bottom"></div>
@@ -215,9 +258,14 @@
         </div>
         <div class="contact-container">
           <form
-            action="https://web3forms.com"
+            action="https://api.web3forms.com/submit"
             method="POST"
             class="contact-form">
+            <input
+              type="hidden"
+              name="access_key"
+              value="5e64c9fa-feeb-4691-90c4-bf30492c1471" />
+
             <div class="input-row">
               <div class="input-group">
                 <label class="words" for="name">Name</label>
@@ -272,23 +320,44 @@
       <footer>
         <div class="footer-box">
           <div class="s first-box">
-            <h2 style="font-size: 3.1rem; color: #c6ff00">Portfolio</h2>
-            <p>
-              Turning ideas into fast, interactive, and pixel-perfect websites.
+            <h2 style="font-size: 3.1rem; color: #c6ff00">
+              PR <br /><span id="services">WEb Services</span>
+            </h2>
+            <i
+              ><p>
+                "Turning ideas into fast, interactive, and pixel-perfect
+                websites."
+              </p></i
+            >
+            <p style="margin-top: 2rem; color: #c6ff00" class="add">
+              Address :
+              <span style="color: white"
+                >Near Saifi Medical, Ashok Vihar , Loni (Ghaziabad).</span
+              >
             </p>
+            <p style="color: #c6ff00">
+              Gmail :
+              <a
+                style="color: white; margin-top: 1rem; text-decoration: none"
+                href="mailto:parvez.rajput.dev@gmail.com"
+                >parvez.rajput.dev@gmail.com</a
+              >
+            </p>
+            <p>© 2026 Parvez Rajput. All rights reserved.</p>
           </div>
           <div class="s second-box">
-            <h2>quick links</h2>
-            <ul>
-              <li><a href="#home">Home</a></li>
-              <li><a href="#about-section">About</a></li>
-              <li><a href="#my-skills">My Skills</a></li>
-              <li><a href="#form">Contact</a></li>
+            <h2>Quick Links</h2>
+            <ul class="navs">
+              <li class="ls"><a id="anchor" href="#home">Home</a></li>
+              <li class="ls"><a id="anchor" href="#about-section">About</a></li>
+              <li class="ls"><a id="anchor" href="#my-skills">My Skills</a></li>
+              <li class="ls"><a id="anchor" href="#form">Contact</a></li>
             </ul>
           </div>
           <div class="s third-box">
+            <h2>Profiles</h2>
             <div class="card-box">
-              <ul>
+              <ul class="card-box-ul">
                 <li class="iso-pro">
                   <span></span>
                   <span></span>
@@ -304,7 +373,7 @@
                   <div class="text">github</div>
                 </li>
                 <li class="iso-pro">
-                  <span></span> 
+                  <span></span>
                   <span></span>
                   <span></span>
                   <a href="">
@@ -312,7 +381,8 @@
                       class="svg"
                       xmlns="http://www.w3.org/2000/svg"
                       viewBox="0 0 448 512">
-                      <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+                      <path
+                        d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z" />
                     </svg>
                   </a>
                   <div class="text">Linkedin</div>
@@ -338,6 +408,5 @@
         </div>
       </footer>
     </div>
-    <script src="/scripts/animation.js"></script>
   </body>
 </html>

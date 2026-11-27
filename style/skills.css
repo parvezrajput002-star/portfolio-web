@@ -1,3 +1,7 @@
+#my-skills {
+  margin-top: 8rem;
+}
+
 .skills-head {
   position: relative;
   font-size: 4.5rem;
@@ -61,7 +65,8 @@
   padding: 1rem;
   background-color: #0e0e0e !important;
   width: 80%;
-  height: 62%;
+  max-height: 22vh;
+  height: 100%;
   border-radius: 10px;
   z-index: 100;
 }
@@ -259,4 +264,32 @@
   height: 10px;
   background-color: #c6ff00;
   border-radius: 10px;
+}
+
+@media screen and (max-width: 768px) {
+  #my-skills {
+    margin-top: 3rem;
+    padding: 0.8rem;
+  }
+
+  .skills-head {
+    font-size: 2.5rem;
+  }
+
+  .skills-head::before {
+    display: none;
+  }
+
+  .skills-para {
+    font-size: 1.2rem;
+  }
+
+  .cards-container {
+    grid-template-columns: none;
+    align-items: none;
+    height: auto;
+    width: 96%;
+    gap: 4rem;
+    padding: 2rem 0;
+  }
 }
