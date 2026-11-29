@@ -2,17 +2,16 @@
   border: 0;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 html,
 body {
-  scroll-behavior: smooth;
   width: 100vw;
   min-height: 100vh;
   background-color: #080A08;
   font-family: "Bebas Neue" , sans-serif;
   color: #F5F5F0;
-  overflow-x: hidden;
 }
 
 section{
@@ -2134,4 +2133,8 @@ section{
   }
 }
 
+
+@media screen and (max-width:360px){
+  
+}
 
