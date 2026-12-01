@@ -426,7 +426,6 @@ h3 {
 }
 
 @media screen and (max-width: 768px) {
-  
   .home-image::before {
     display: none;
   }
