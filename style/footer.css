@@ -194,7 +194,7 @@ footer {
   }
 }
 
-@media screen and (max-width: 360px) {
+@media screen and (max-width: 480px) {
   footer {
     width: 100%;
     height: auto;
