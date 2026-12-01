@@ -426,14 +426,6 @@ h3 {
 }
 
 @media screen and (max-width: 768px) {
-  .ul-1,
-  nav::before,
-  .container-title::before,
-  .home-image::before,
-  .disc,
-  h3 {
-    display: none;
-  }
   
   .home-image::before {
     display: none;
